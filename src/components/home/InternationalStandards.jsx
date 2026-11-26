@@ -1,22 +1,18 @@
 ﻿import { useEffect } from 'react';
 import './InternationalStandards.css';
 
-const standards = [
+const productCategories = [
   {
-    name: 'European Standards',
-    type: 'europe'
+    name: 'Spices'
   },
   {
-    name: 'Gulf Standards',
-    type: 'gulf'
+    name: 'Coconut Products'
   },
   {
-    name: 'Asian Standards',
-    type: 'asia'
+    name: 'Agricultural Products'
   },
   {
-    name: 'Middle-East Standards',
-    type: 'middleeast'
+    name: 'Handicrafts'
   }
 ];
 
@@ -107,25 +103,18 @@ function InternationalStandards() {
 
         <div className="international-standards__top">
 
-          <div className="international-standards__logo">
-            <img
-              src="/assets/images/SGS-Logo.png"
-              alt="SGS"
-            />
-          </div>
-
           <div className="international-standards__eyebrow">
             <WorldIcon />
-            <span>International Standards</span>
+            <span>Product Categories</span>
           </div>
 
-          <h2>We Provide International Standards</h2>
+          <h2>Explore Our Product Categories</h2>
 
         </div>
 
         <div className="international-standards__grid">
 
-          {standards.map((standard, index) => (
+          {productCategories.map((category, index) => (
             <div
               className={`international-standards__card ${
                 index === 0
@@ -135,14 +124,14 @@ function InternationalStandards() {
               style={{
                 '--standard-delay': `${index * 0.12}s`
               }}
-              key={standard.name}
+              key={category.name}
             >
 
               <div className="international-standards__icon">
-                <StandardIcon type={standard.type} />
+                <StandardIcon />
               </div>
 
-              <h3>{standard.name}</h3>
+              <h3>{category.name}</h3>
 
               <span className="international-standards__line" />
 

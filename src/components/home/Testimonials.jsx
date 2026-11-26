@@ -3,19 +3,19 @@ import './Testimonials.css';
 
 const testimonials = [
   {
-    text: 'XYZ Exports has consistently delivered high-quality products on time. Their professionalism and attention to detail make them a reliable global partner. We look forward to a long-term collaboration.',
+    text: 'World Natural Trade has consistently delivered high-quality products on time. Their professionalism and attention to detail make them a reliable global partner. We look forward to a long-term collaboration.',
     image: '/assets/images/avatar-1-150x150.webp',
     name: 'Rajesh Mehta',
     location: 'Mumbai',
   },
   {
-    text: "We've worked with many exporters, but XYZ Exports stands out for their transparent communication and top-notch service. Truly impressed by their commitment to excellence.",
+    text: "We've worked with many exporters, but World Natural Trade stands out for their transparent communication and top-notch service. Truly impressed by their commitment to excellence.",
     image: '/assets/images/avatar-2-150x150.webp',
     name: 'Merlin',
     location: 'Chennai',
   },
   {
-    text: 'XYZ Exports exceeded our expectations with their timely shipments and premium product quality. A trustworthy export company with a global vision.',
+    text: 'World Natural Trade exceeded our expectations with their timely shipments and premium product quality. A trustworthy export company with a global vision.',
     image: '/assets/images/avatar-3-150x150.webp',
     name: 'Mohammed Ali',
     location: 'Bangalore',

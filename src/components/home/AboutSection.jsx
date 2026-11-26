@@ -47,7 +47,7 @@ function AboutSection() {
             <img
               className="about-section__main-image"
               src="/assets/images/newAbout.png"
-              alt="XYZ Exports global shipping"
+              alt="World Natural Trade products"
             />
           </div>
 
@@ -55,7 +55,7 @@ function AboutSection() {
             <img
               className="about-section__secondary-image"
               src="/assets/images/about2.png"
-              alt="XYZ Exports products"
+              alt="Products offered by World Natural Trade"
             />
           </div>
 
@@ -75,10 +75,10 @@ function AboutSection() {
             About Company
           </div>
 
-          <h2>XYZ Exports</h2>
+          <h2>World Natural Trade</h2>
 
           <p className="about-section__description">
-            <strong>XYZ Exports</strong> is a trusted name in the export
+            <strong>World Natural Trade</strong> is a trusted name in the export
             industry, proudly serving global markets for over <strong>10
             years</strong>. We specialize in bulk exports with a minimum
             order quantity of <strong>1000 MT</strong> throughout the year,
@@ -87,7 +87,7 @@ function AboutSection() {
             operations from <strong>October to April</strong> during the
             unseasonal period. With deep market insights and a flexible
             approach, we adapt to fluctuating global demands with precision.
-            At XYZ Exports, we are committed to quality, timely delivery and
+            At World Natural Trade, we are committed to quality, timely delivery and
             building lasting business relationships worldwide.
           </p>
 

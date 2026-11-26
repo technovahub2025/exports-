@@ -99,7 +99,7 @@ function PaymentTerms() {
               </div>
 
               <h2 className="payment-content__title payment-animate">
-                Your Brand Exports
+                World Natural Trade
               </h2>
 
               <div className="payment-methods">
@@ -123,7 +123,7 @@ function PaymentTerms() {
                 exporter committed to trustworthiness, we place the utmost
                 importance on integrity, transparency, and consistency in every
                 business interaction. As trust is paramount for{' '}
-                <strong>Your Brand Exporters</strong>, our credibility can be
+                <strong>World Natural Trade</strong>, our credibility can be
                 verified across India. Additionally, we furnish requisite
                 certificates and deliver a visual experience of our products
                 based on your specific requirements. We offer video content

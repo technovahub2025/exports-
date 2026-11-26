@@ -10,23 +10,23 @@ import './WhyChooseUs.css';
 const features = [
   {
     icon: FaHeadset,
-    title: '24/7 Hours Support',
-    text: '24/7 dedicated support for seamless global trade and customer satisfaction anytime, anywhere.'
+    title: 'Product Information',
+    text: 'Contact us for information about a specific product.'
   },
   {
     icon: FaCrown,
-    title: 'Premium Products',
-    text: 'Discover our premium export products crafted for quality, trusted globally, delivered seamlessly.'
+    title: 'Product Categories',
+    text: 'Browse the product categories listed on this website.'
   },
   {
     icon: FaTruckFast,
-    title: 'Fast & Efficient Delivery',
-    text: 'Fast and efficient delivery ensuring timely shipments and customer satisfaction every time.'
+    title: 'Product Enquiries',
+    text: 'Reach us by phone or email with your product enquiry.'
   },
   {
     icon: FaTags,
-    title: 'Affordable Price',
-    text: 'Affordable export solutions with quality assurance, timely delivery, and competitive global pricing.'
+    title: 'Contact Information',
+    text: 'Find our address and contact details on the Contact Us page.'
   }
 ];
 
@@ -76,14 +76,14 @@ function WhyChooseUs() {
             </div>
 
             <h2>
-              XYZ Exports
+              World Natural Trade
             </h2>
           </div>
 
           <div className="why-choose-us__image-wrap">
             <img
               src="/assets/images/Why-Choose-Us.png"
-              alt="XYZ Exports cargo ship"
+              alt="Cargo ship"
             />
           </div>
 

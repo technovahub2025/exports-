@@ -57,88 +57,6 @@
   font-size: 16px;
   line-height: 1.7;
 }
-
-
-/* CATALOGUE VIEWER */
-
-.ecatalogue__viewer {
-  position: relative;
-
-  /*
-   * Match the viewer much closer to the
-   * actual two-page catalogue width.
-   */
-  width: min(100%, 1000px);
-
-  margin: 0 auto;
-
-  padding: 0;
-
-  background: #777;
-
-  border-radius: 8px;
-
-  box-shadow:
-    0 18px 45px rgba(0, 0, 0, 0.14);
-
-  overflow: hidden;
-}
-
-
-/*
- * Let DFlip calculate the actual PDF size.
- */
-
-.ecatalogue__viewer .df-container,
-.ecatalogue__viewer .df-wrap {
-  width: 100% !important;
-  height: auto !important;
-  min-height: 0 !important;
-}
-
-
-/*
- * Center the book.
- */
-
-.ecatalogue__viewer .df-book-container {
-  margin-left: auto !important;
-  margin-right: auto !important;
-}
-
-
-/*
- * Don't distort the PDF.
- */
-
-.ecatalogue__viewer .df-book {
-  max-width: none !important;
-}
-
-
-/*
- * Navigation.
- */
-
-.ecatalogue__viewer .df-ui {
-  z-index: 20;
-}
-
-.ecatalogue__viewer .df-controls {
-  z-index: 30;
-}
-
-
-/* TABLET */
-
-@media (max-width: 1050px) {
-
-  .ecatalogue__viewer {
-    width: 100%;
-  }
-}
-
-
 /* MOBILE */
 
 @media (max-width: 767px) {
@@ -159,18 +77,6 @@
     font-size: 14px;
   }
 
-  .ecatalogue__viewer {
-    width: 100%;
-    padding: 0;
-    border-radius: 6px;
-  }
-
-  .ecatalogue__viewer .df-container,
-  .ecatalogue__viewer .df-wrap {
-    width: 100% !important;
-    height: auto !important;
-    min-height: 0 !important;
-  }
 }
 
 

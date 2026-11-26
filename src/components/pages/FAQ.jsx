@@ -6,28 +6,28 @@ import './FAQ.css';
 
 const faqs = [
   {
-    question: 'What types of products does XYZ Exports deal with?',
-    answer: 'XYZ Exports specializes in a wide range of export products including agricultural commodities, spices, garments, handicrafts, and processed foods, depending on client needs and market demand.'
+    question: 'What types of products does World Natural Trade deal with?',
+    answer: 'Browse the product categories on our website or contact us about a specific product.'
   },
   {
     question: 'Are your products certified for international standards?',
-    answer: 'Yes, all our export products comply with relevant international quality standards and certifications, ensuring safety, hygiene, and authenticity.'
+    answer: 'Please contact us for current certification information about a specific product.'
   },
   {
     question: 'Can I request custom packaging or labeling for export?',
-    answer: 'Absolutely. We offer custom packaging, private labeling, and branding options tailored to the importer’s requirements.'
+    answer: 'Please contact us to discuss packaging or labeling requests.'
   },
   {
     question: 'What is the minimum order quantity (MOQ) for exports?',
-    answer: 'MOQ varies based on the product category. Please contact our team for specific product-related MOQ details.'
+    answer: 'Please contact us for order details for a specific product.'
   },
   {
-    question: 'Which countries does XYZ Exports supply to?',
-    answer: 'We currently export to several countries across the Middle East, Europe, Africa, and Southeast Asia, and are open to exploring new markets.'
+    question: 'Can I enquire about delivery to my location?',
+    answer: 'Please contact us to discuss product availability for your destination.'
   },
   {
-    question: 'How do I place a bulk export order with XYZ Exports?',
-    answer: 'You can contact us through our website or email. Our export manager will guide you through the ordering, documentation, and shipping process.'
+    question: 'How do I enquire about a product from World Natural Trade?',
+    answer: 'Contact us by phone or email with your product enquiry.'
   }
 ];
 

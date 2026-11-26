@@ -1,5 +1,6 @@
 
-export const BASE_PATH = '/test_exports';
+export const BASE_PATH =
+  import.meta.env.BASE_URL.replace(/\/$/, '') || '/';
 
 const normalizeSlashes = (path) => path.replace(/\/{2,}/g, '/');
 

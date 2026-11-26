@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { FaGlobe, FaArrowUpRightFromSquare, FaFileLines } from 'react-icons/fa6';
+import { FaGlobe, FaFileLines } from 'react-icons/fa6';
 import { routerPath as withBasePath } from '../../utils/basePath.js';
 import './Certificates.css';
 
@@ -29,7 +29,7 @@ function Certificates() {
         <div className="certificates-page__hero-content">
           <div className="certificates-page__eyebrow">
             <FaGlobe />
-            <span>XYZ Exports</span>
+            <span>World Natural Trade</span>
           </div>
           <h1>Certificates</h1>
           <div className="certificates-page__breadcrumb">

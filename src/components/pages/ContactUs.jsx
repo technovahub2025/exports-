@@ -15,19 +15,19 @@ const contactInfo = [
   {
     icon: FaLocationDot,
     title: 'Our Address',
-    content: '123 Business Avenue, Industrial Area, Chennai, Tamil Nadu, India - 600001.'
+    content: 'No: 2, 1st Cross, Sarath Nagar, Pondicherry, India.'
   },
   {
     icon: FaPhone,
     title: 'Phone',
-    content: '+91 9876543210',
-    href: 'tel:+919790340841'
+    content: '8268629162',
+    href: 'tel:+918268629162'
   },
   {
     icon: FaEnvelope,
     title: 'Email',
-    content: 'info@xyzexports.com',
-    href: 'mailto:info@zazaexports.com'
+    content: 'worldnaturaltrade@gmail.com',
+    href: 'mailto:worldnaturaltrade@gmail.com'
   },
   {
     icon: FaClock,

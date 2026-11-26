@@ -1,5 +1,5 @@
 ﻿/* =========================================================
-   ZAZA EXPORTS — MODERN HEADER
+   SITE HEADER
 ========================================================= */
 
 .zaza-header {
@@ -48,6 +48,15 @@
 .zaza-header__logo a {
   display: flex;
   align-items: center;
+}
+
+.zaza-header__brand {
+  color: #ffffff;
+  font-family: "DM Sans", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.15;
+  text-decoration: none;
 }
 
 .zaza-header__logo img {
@@ -560,6 +569,11 @@
     max-height: 48px !important;
   }
 
+    .zaza-mobile-menu__header .zaza-header__brand {
+      max-width: 190px;
+      font-size: 17px;
+    }
+
   .zaza-mobile-menu__close {
     display: flex !important;
 
@@ -866,4 +880,94 @@
 
 .zaza-mobile-submenu .zaza-dropdown__divider {
   margin: 8px 0;
+}
+
+.zaza-header__logo,
+.zaza-header__logo a {
+  width: auto !important;
+  height: auto !important;
+}
+
+.zaza-header__logo {
+  flex: 0 1 220px !important;
+}
+
+.zaza-header__logo a {
+  max-width: 220px;
+}
+
+.zaza-header__brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  max-width: 100%;
+  padding: 9px 14px 8px;
+  border: 1px solid rgba(180, 154, 90, 0.35);
+  border-radius: 6px;
+  background: #f7f6f0;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+  text-align: center;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.zaza-header__brand-main {
+  color: #173f2a;
+  font-family: "DM Sans", "Segoe UI", sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.055em;
+  line-height: 1.05;
+  white-space: nowrap;
+}
+
+.zaza-header__brand-trade {
+  padding-left: 0.34em;
+  color: #80652b;
+  font-family: "DM Sans", "Segoe UI", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.34em;
+  line-height: 1;
+}
+
+.zaza-header__logo a:hover .zaza-header__brand,
+.zaza-mobile-menu__header a:hover .zaza-header__brand {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 16px rgba(0, 0, 0, 0.16);
+}
+
+@media (max-width: 1024px) {
+  .zaza-header__logo {
+    flex: 1 1 auto !important;
+  }
+
+  .zaza-header__brand-main {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 767px) {
+  .zaza-header__logo a,
+  .zaza-header__brand {
+    max-width: 180px;
+  }
+
+  .zaza-header__brand {
+    gap: 3px;
+    padding: 7px 10px 6px;
+  }
+
+  .zaza-header__brand-main {
+    font-size: 14px;
+    letter-spacing: 0.04em;
+  }
+
+  .zaza-header__brand-trade {
+    font-size: 9px;
+    letter-spacing: 0.3em;
+  }
 }

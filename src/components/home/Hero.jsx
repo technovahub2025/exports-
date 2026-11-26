@@ -60,18 +60,18 @@ function Hero() {
 
           <div className="hero__welcome">
             <span className="hero__truck">✦</span>
-            <span>Welcome to XYZ Exports</span>
+            <span>Welcome to World Natural Trade</span>
           </div>
 
           <h1>
-            Connecting <span>Markets</span>
+            Explore <span>Our Products</span>
             <br />
-            Across The Globe
+            Browse Our Range
           </h1>
 
           <p className="hero__description">
-            XYZ Exports bridges international trade, delivering quality
-            products and connecting global markets with trust and efficiency.
+            Explore the products listed on this website and contact us with
+            your enquiries.
           </p>
 
           <div className="hero__bottom">
@@ -81,12 +81,12 @@ function Hero() {
               <span>↗</span>
             </a>
 
-            <a href="tel:919790340841" className="hero__phone">
+            <a href="tel:+918268629162" className="hero__phone">
               <span className="hero__phone-icon">☎</span>
 
               <span className="hero__phone-text">
                 <span>Call us any time</span>
-                <strong>+91 97903 40841</strong>
+                <strong>8268629162</strong>
               </span>
             </a>
 
@@ -162,7 +162,7 @@ function Hero() {
       </div>
 
       <a
-        href="https://wa.me/919790340841"
+        href="https://wa.me/918268629162"
         className="hero__whatsapp"
         aria-label="Chat on WhatsApp"
         target="_blank"

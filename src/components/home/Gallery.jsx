@@ -1,12 +1,12 @@
 ﻿import './Gallery.css';
 
 const galleryImages = [
-  { src: '/assets/images/galleryImg1.png', alt: 'XYZ Exports gallery image 1' },
-  { src: '/assets/images/galleryImg2.png', alt: 'XYZ Exports gallery image 2' },
-  { src: '/assets/images/galleryImg3.png', alt: 'XYZ Exports gallery image 3' },
-  { src: '/assets/images/galleryImg4.png', alt: 'XYZ Exports gallery image 4' },
-  { src: '/assets/images/galleryImg5.png', alt: 'XYZ Exports gallery image 5' },
-  { src: '/assets/images/galleryImg6.png', alt: 'XYZ Exports gallery image 6' },
+  { src: '/assets/images/galleryImg1.png', alt: 'World Natural Trade gallery image 1' },
+  { src: '/assets/images/galleryImg2.png', alt: 'World Natural Trade gallery image 2' },
+  { src: '/assets/images/galleryImg3.png', alt: 'World Natural Trade gallery image 3' },
+  { src: '/assets/images/galleryImg4.png', alt: 'World Natural Trade gallery image 4' },
+  { src: '/assets/images/galleryImg5.png', alt: 'World Natural Trade gallery image 5' },
+  { src: '/assets/images/galleryImg6.png', alt: 'World Natural Trade gallery image 6' },
 ];
 
 function GalleryColumn({ images, reverse = false }) {

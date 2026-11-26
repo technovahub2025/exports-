@@ -2,7 +2,7 @@
 import { Link } from 'react-router-dom';
 import { routerPath as withBasePath } from '../../utils/basePath.js';
 import './Footer.css';
-import { FaFacebookF, FaInstagram, FaLinkedinIn, FaWhatsapp } from 'react-icons/fa';
+import { FaFacebookF, FaInstagram, FaWhatsapp } from 'react-icons/fa';
 
 const products = [
   ['Onion', '/onion/'],
@@ -55,23 +55,38 @@ function Footer() {
             className="zaza-footer__company"
             style={{ '--footer-delay': '0s' }}
           >
-            <img
-              src="/assets/images/Zaza-Exports-Logo.png"
-              alt="XYZ Exports"
-              className="zaza-footer__logo"
-            />
+            <div className="zaza-footer__brand">World Natural Trade</div>
 
             <p>
-              Trusted export company delivering quality products worldwide.
-              Committed to excellence, timely delivery, and customer
-              satisfaction. Your reliable partner in global trade solutions.
+              Explore the products on this website and contact us for product
+              information.
             </p>
 
             <div className="zaza-footer__social">
-              <a href="#" aria-label="Facebook"><FaFacebookF /></a>
-              <a href="#" aria-label="X"><FaInstagram /></a>
-              <a href="#" aria-label="LinkedIn"><FaLinkedinIn /></a>
-              <a href="#" aria-label="WhatsApp"><FaWhatsapp /></a>
+              <a
+                href="https://www.facebook.com/share/1FdxGJvRUo/"
+                aria-label="Facebook"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <FaFacebookF />
+              </a>
+              <a
+                href="https://www.instagram.com/world_natural_trade"
+                aria-label="Instagram"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <FaInstagram />
+              </a>
+              <a
+                href="https://wa.me/918268629162"
+                aria-label="WhatsApp"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <FaWhatsapp />
+              </a>
             </div>
           </div>
 
@@ -120,16 +135,19 @@ function Footer() {
             <h3>Contact Us</h3>
 
             <p>
-              123 Business Avenue, Industrial Area, Chennai, Tamil Nadu, India - 600001.
-
+              No: 2, 1st Cross, Sarath Nagar, Pondicherry, India.
             </p>
 
-            <a href="mailto:info@zazaexports.com">
-              info@xyzexports.com
+            <a href="tel:+918268629162">
+              8268629162
             </a>
 
-            <a href="https://zazaexports.com/" target="_blank" rel="noreferrer">
-              xyzexports.com
+            <a href="mailto:worldnaturaltrade@gmail.com">
+              worldnaturaltrade@gmail.com
+            </a>
+
+            <a href="https://www.worldnaturaltrade.com/" target="_blank" rel="noreferrer">
+              worldnaturaltrade.com
             </a>
           </div>
 
@@ -141,7 +159,7 @@ function Footer() {
       <div className="zaza-footer__bottom">
         <div className="zaza-footer__bottom-container">
           <p>
-            © 2018 - 2026 XYZ Exports. All Rights Reserved.
+            © World Natural Trade. All Rights Reserved.
           </p>
 
           <p>

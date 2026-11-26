@@ -43,7 +43,7 @@ function Header() {
       return;
     }
 
-    window.location.href = `${BASE_PATH}/#about-company`;
+    window.location.href = withBasePath('/#about-company');
   };
 
   const renderCategoryLinks = (categories, mobile = false) =>
@@ -63,10 +63,10 @@ function Header() {
       <div className="zaza-header__container">
         <div className="zaza-header__logo">
           <Link to={withBasePath('/')} onClick={closeMobile}>
-            <img
-              src="/assets/images/Zaza-Exports-Logo.png"
-              alt="Zaza Exports"
-            />
+            <span className="zaza-header__brand">
+              <span className="zaza-header__brand-main">WORLD NATURAL</span>
+              <span className="zaza-header__brand-trade">TRADE</span>
+            </span>
           </Link>
         </div>
 
@@ -153,10 +153,10 @@ function Header() {
       >
         <div className="zaza-mobile-menu__header">
           <Link to={withBasePath('/')} onClick={closeMobile}>
-            <img
-              src="/assets/images/Zaza-Exports-Logo.png"
-              alt="Zaza Exports"
-            />
+            <span className="zaza-header__brand">
+              <span className="zaza-header__brand-main">WORLD NATURAL</span>
+              <span className="zaza-header__brand-trade">TRADE</span>
+            </span>
           </Link>
 
           <button

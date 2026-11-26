@@ -122,7 +122,7 @@ function ProductPage() {
             <div className="product-details__content">
 
               <span className="product-details__label">
-                XYZ Exports
+                World Natural Trade
               </span>
 
               <h2>{product.name}</h2>
