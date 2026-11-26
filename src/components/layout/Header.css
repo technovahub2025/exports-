@@ -901,21 +901,19 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 4px;
+  gap: 3px;
   max-width: 100%;
-  padding: 9px 14px 8px;
-  border: 1px solid rgba(180, 154, 90, 0.35);
-  border-radius: 6px;
-  background: #f7f6f0;
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
   text-align: center;
-  transition:
-    transform 0.2s ease,
-    box-shadow 0.2s ease;
+  transition: transform 0.2s ease;
 }
 
 .zaza-header__brand-main {
-  color: #173f2a;
+  color: #fffaf0;
   font-family: "DM Sans", "Segoe UI", sans-serif;
   font-size: 17px;
   font-weight: 700;
@@ -925,8 +923,7 @@
 }
 
 .zaza-header__brand-trade {
-  padding-left: 0.34em;
-  color: #80652b;
+  color: #e5c779;
   font-family: "DM Sans", "Segoe UI", sans-serif;
   font-size: 10px;
   font-weight: 600;
@@ -937,7 +934,6 @@
 .zaza-header__logo a:hover .zaza-header__brand,
 .zaza-mobile-menu__header a:hover .zaza-header__brand {
   transform: translateY(-1px);
-  box-shadow: 0 5px 16px rgba(0, 0, 0, 0.16);
 }
 
 @media (max-width: 1024px) {
@@ -958,7 +954,6 @@
 
   .zaza-header__brand {
     gap: 3px;
-    padding: 7px 10px 6px;
   }
 
   .zaza-header__brand-main {
