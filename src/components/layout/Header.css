@@ -9,18 +9,12 @@
   width: 100%;
   z-index: 9999;
 
-  background:
-    linear-gradient(
-      135deg,
-      rgba(3, 37, 65, 0.97) 0%,
-      rgba(7, 65, 105, 0.96) 52%,
-      rgba(9, 82, 130, 0.95) 100%
-    );
+  background: #f8fafc;
 
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(23, 50, 77, 0.12);
 
   box-shadow:
-    0 8px 30px rgba(0, 20, 40, 0.16);
+    0 6px 20px rgba(23, 50, 77, 0.08);
 
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
@@ -51,7 +45,7 @@
 }
 
 .zaza-header__brand {
-  color: #ffffff;
+  color: #17324d;
   font-family: "DM Sans", sans-serif;
   font-size: 18px;
   font-weight: 700;
@@ -69,8 +63,8 @@
 }
 
 .zaza-header__logo a:hover img {
-  transform: scale(1.025);
-  filter: brightness(1.06);
+  transform: none;
+  filter: none;
 }
 
 /* =========================================================
@@ -101,7 +95,7 @@
 
   background: transparent;
 
-  color: rgba(255, 255, 255, 0.94);
+  color: #17324d;
 
   font-family: "Poppins", sans-serif;
   font-size: 14px;
@@ -131,7 +125,7 @@
 
   border-radius: 999px;
 
-  background: #ffca2f;
+  background: #228b55;
 
   transform: scaleX(0);
   transform-origin: center;
@@ -142,7 +136,7 @@
 .zaza-nav__link:hover,
 .zaza-nav__link:focus,
 .zaza-nav__link.active {
-  color: #ffffff;
+  color: #228b55;
 }
 
 .zaza-nav__link:hover::after,
@@ -195,11 +189,11 @@
 
   background: rgba(255, 255, 255, 0.98);
 
-  border: 1px solid rgba(7, 88, 133, 0.08);
+  border: 1px solid rgba(23, 50, 77, 0.08);
   border-radius: 14px;
 
   box-shadow:
-    0 18px 50px rgba(0, 25, 50, 0.22);
+    0 18px 50px rgba(23, 50, 77, 0.16);
 
   opacity: 0;
   visibility: hidden;
@@ -257,7 +251,7 @@
   border-radius: 9px;
 
   background: transparent;
-  color: #263746;
+  color: #17324d;
 
   font-family: "Poppins", sans-serif;
   font-size: 13px;
@@ -276,8 +270,8 @@
 }
 
 .zaza-dropdown__item:hover {
-  background: #eaf5fa;
-  color: #075985;
+  background: #edf8f1;
+  color: #228b55;
   padding-left: 18px;
 }
 
@@ -304,11 +298,11 @@
 
   background: rgba(255, 255, 255, 0.98);
 
-  border: 1px solid rgba(7, 88, 133, 0.08);
+  border: 1px solid rgba(23, 50, 77, 0.08);
   border-radius: 14px;
 
   box-shadow:
-    0 18px 50px rgba(0, 25, 50, 0.22);
+    0 18px 50px rgba(23, 50, 77, 0.16);
 
   opacity: 0;
   visibility: hidden;
@@ -365,7 +359,7 @@
       #ffd95a
     );
 
-  color: #063b59;
+  color: #17324d;
 
   font-family: "Poppins", sans-serif;
   font-size: 13px;
@@ -387,7 +381,7 @@
 
   background: #ffffff;
 
-  color: #075985;
+  color: #228b55;
 
   box-shadow:
     0 10px 25px rgba(0, 0, 0, 0.2);
@@ -420,11 +414,11 @@
   padding: 0;
   margin: 0;
 
-  border: 1px solid rgba(255,255,255,0.18);
+  border: 1px solid rgba(23, 50, 77, 0.18);
   border-radius: 11px;
 
-  background: rgba(255,255,255,0.10);
-  color: #ffffff;
+  background: rgba(23, 50, 77, 0.04);
+  color: #17324d;
 
   font-size: 26px;
   line-height: 1;
@@ -505,13 +499,7 @@
     padding: 0 !important;
     margin: 0 !important;
 
-    background:
-      linear-gradient(
-        145deg,
-        #032541 0%,
-        #06466d 55%,
-        #075985 100%
-      ) !important;
+    background: #f8fafc !important;
 
     overflow-x: hidden !important;
     overflow-y: auto !important;
@@ -558,7 +546,7 @@
     align-items: center !important;
     justify-content: space-between !important;
 
-    border-bottom: 1px solid rgba(255,255,255,0.14) !important;
+    border-bottom: 1px solid rgba(23, 50, 77, 0.12) !important;
   }
 
   .zaza-mobile-menu__header img {
@@ -591,8 +579,8 @@
     border: 0 !important;
     border-radius: 10px !important;
 
-    background: #ffca2f !important;
-    color: #063b59 !important;
+    background: #228b55 !important;
+    color: #ffffff !important;
 
     font-size: 28px !important;
     line-height: 1 !important;
@@ -634,11 +622,11 @@
     box-sizing: border-box !important;
 
     border: 0 !important;
-    border-bottom: 1px solid rgba(255,255,255,0.10) !important;
+    border-bottom: 1px solid rgba(23, 50, 77, 0.12) !important;
 
     background: transparent !important;
 
-    color: #ffffff !important;
+    color: #17324d !important;
 
     font-family: "Poppins", sans-serif !important;
     font-size: 15px !important;
@@ -652,7 +640,28 @@
 
   .zaza-mobile-link:hover,
   .zaza-mobile-link.active {
-    color: #ffca2f !important;
+    color: #228b55 !important;
+  }
+
+  .zaza-mobile-link__text {
+    color: #17324d !important;
+    text-decoration: none !important;
+  }
+
+  .zaza-mobile-link__arrow {
+    padding: 0 5px !important;
+    border: 0 !important;
+    background: transparent !important;
+    color: #17324d !important;
+    font: inherit !important;
+    cursor: pointer !important;
+  }
+
+  .zaza-mobile-link:hover .zaza-mobile-link__text,
+  .zaza-mobile-link:hover .zaza-mobile-link__arrow,
+  .zaza-mobile-link.active .zaza-mobile-link__text,
+  .zaza-mobile-link.active .zaza-mobile-link__arrow {
+    color: #228b55 !important;
   }
 
   /* =======================================================
@@ -669,7 +678,7 @@
     margin: 4px 0 8px 6px !important;
     padding: 4px 0 4px 14px !important;
 
-    border-left: 2px solid rgba(255,202,47,0.55) !important;
+    border-left: 2px solid rgba(34, 139, 85, 0.55) !important;
   }
 
   .zaza-mobile-sublink {
@@ -690,7 +699,7 @@
 
     background: transparent !important;
 
-    color: rgba(255,255,255,0.85) !important;
+    color: rgba(23, 50, 77, 0.82) !important;
 
     font-family: "Poppins", sans-serif !important;
     font-size: 14px !important;
@@ -702,7 +711,7 @@
   }
 
   .zaza-mobile-sublink:hover {
-    color: #ffca2f !important;
+    color: #228b55 !important;
   }
 
   .zaza-mobile-nested {
@@ -715,7 +724,7 @@
     margin-left: 5px !important;
     padding-left: 13px !important;
 
-    border-left: 1px solid rgba(255,255,255,0.14) !important;
+    border-left: 1px solid rgba(23, 50, 77, 0.14) !important;
   }
 }
 
@@ -1033,7 +1042,7 @@
   }
 }
 
-/* Shared seamless glow for visible World Natural Trade logo placements */
+/* Shared wrapper for visible World Natural Trade logo placements */
 .world-natural-trade-logo-wrap {
   position: relative;
   display: inline-flex;
@@ -1048,7 +1057,10 @@
   z-index: 1;
 }
 
-.zaza-header .world-natural-trade-logo-wrap > img,
+.zaza-header .world-natural-trade-logo-wrap > img {
+  filter: none;
+}
+
 .zaza-footer .world-natural-trade-logo-wrap > img {
   filter:
     drop-shadow(0 0 4px rgba(255, 255, 255, 0.98))
