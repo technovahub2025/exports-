@@ -1017,19 +1017,43 @@
   }
 }
 
-/* Compact contrast panel for the transparent World Natural Trade logo */
-.zaza-header__logo a,
-.zaza-mobile-menu__header a {
-  box-sizing: border-box;
-  padding: 5px 7px;
-  border-radius: 5px;
-  background: #ffffff;
+/* Shared seamless glow for visible World Natural Trade logo placements */
+.world-natural-trade-logo-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  isolation: isolate;
 }
 
-@media (max-width: 767px) {
-  .zaza-header__logo a,
-  .zaza-mobile-menu__header a {
-    padding: 4px 6px;
-    border-radius: 5px;
-  }
+.world-natural-trade-logo-wrap > img {
+  position: relative;
+  z-index: 1;
+}
+
+.zaza-header .world-natural-trade-logo-wrap::before,
+.zaza-footer .world-natural-trade-logo-wrap::before {
+  content: '';
+  position: absolute;
+  z-index: 0;
+  inset: -20% -12%;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(255, 255, 255, 0.78) 0%,
+    rgba(255, 255, 255, 0.42) 34%,
+    rgba(255, 255, 255, 0.14) 58%,
+    rgba(255, 255, 255, 0) 80%
+  );
+  filter: blur(11px);
+  pointer-events: none;
+}
+
+.zaza-footer__logo-wrap {
+  margin-bottom: 22px;
+}
+
+.zaza-footer__logo-wrap .zaza-footer__logo {
+  margin-bottom: 0;
 }

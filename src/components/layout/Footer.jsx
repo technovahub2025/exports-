@@ -55,11 +55,13 @@ function Footer() {
             className="zaza-footer__company"
             style={{ '--footer-delay': '0s' }}
           >
-            <img
-              src="/assets/images/world-natural-trade-logo-transparent.png"
-              alt="World Natural Trade"
-              className="zaza-footer__logo"
-            />
+            <div className="world-natural-trade-logo-wrap zaza-footer__logo-wrap">
+              <img
+                src="/assets/images/world-natural-trade-logo-transparent.png"
+                alt="World Natural Trade"
+                className="zaza-footer__logo"
+              />
+            </div>
 
             <p>
               Explore the products on this website and contact us for product
