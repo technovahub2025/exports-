@@ -1051,9 +1051,11 @@
 .zaza-header .world-natural-trade-logo-wrap > img,
 .zaza-footer .world-natural-trade-logo-wrap > img {
   filter:
-    drop-shadow(0 0 5px rgba(255, 255, 255, 0.72))
-    drop-shadow(0 0 13px rgba(255, 255, 255, 0.4))
-    drop-shadow(0 0 22px rgba(255, 255, 255, 0.16));
+    drop-shadow(0 0 4px rgba(255, 255, 255, 0.98))
+    drop-shadow(0 0 11px rgba(255, 255, 255, 0.86))
+    drop-shadow(0 0 24px rgba(255, 255, 255, 0.64))
+    drop-shadow(0 0 43px rgba(255, 255, 255, 0.38))
+    drop-shadow(0 0 68px rgba(255, 255, 255, 0.2));
 }
 
 .zaza-footer__logo-wrap {
