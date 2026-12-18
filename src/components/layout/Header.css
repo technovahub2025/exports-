@@ -970,7 +970,7 @@
 /* Active World Natural Trade logo */
 .zaza-header__logo img {
   display: block !important;
-  width: 165px !important;
+  width: clamp(125px, 34vw, 165px) !important;
   height: auto !important;
   max-width: 100% !important;
   max-height: none !important;
@@ -981,14 +981,38 @@
 
 .zaza-mobile-menu__header img {
   display: block;
-  width: 125px;
+  width: clamp(112px, 34vw, 135px);
   height: auto;
   max-width: calc(100vw - 90px);
   object-fit: contain;
 }
 
-@media (max-width: 767px) {
-  .zaza-header__logo img {
-    width: 135px !important;
+.zaza-mobile-menu__header a {
+  display: block;
+  flex: 0 1 auto;
+  max-width: calc(100% - 56px);
+}
+
+@media (max-width: 1024px) {
+  .zaza-header__container {
+    position: relative;
+  }
+
+  .zaza-header__mobile-toggle {
+    display: flex !important;
+    position: absolute;
+    top: 50%;
+    right: 16px;
+    z-index: 2;
+    flex: 0 0 44px;
+    visibility: visible !important;
+    opacity: 1 !important;
+    transform: translateY(-50%);
+  }
+}
+
+@media (max-width: 380px) {
+  .zaza-header__mobile-toggle {
+    right: 12px;
   }
 }

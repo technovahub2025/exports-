@@ -56,7 +56,7 @@ function Footer() {
             style={{ '--footer-delay': '0s' }}
           >
             <img
-              src="/assets/images/world-natural-trade-logo.jpeg"
+              src="/assets/images/world-natural-trade-logo-transparent.png"
               alt="World Natural Trade"
               className="zaza-footer__logo"
             />
