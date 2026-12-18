@@ -63,10 +63,10 @@ function Header() {
       <div className="zaza-header__container">
         <div className="zaza-header__logo">
           <Link to={withBasePath('/')} onClick={closeMobile}>
-            <span className="zaza-header__brand">
-              <span className="zaza-header__brand-main">WORLD NATURAL</span>
-              <span className="zaza-header__brand-trade">TRADE</span>
-            </span>
+            <img
+              src="/assets/images/world-natural-trade-logo.jpeg"
+              alt="World Natural Trade"
+            />
           </Link>
         </div>
 
@@ -153,10 +153,10 @@ function Header() {
       >
         <div className="zaza-mobile-menu__header">
           <Link to={withBasePath('/')} onClick={closeMobile}>
-            <span className="zaza-header__brand">
-              <span className="zaza-header__brand-main">WORLD NATURAL</span>
-              <span className="zaza-header__brand-trade">TRADE</span>
-            </span>
+            <img
+              src="/assets/images/world-natural-trade-logo.jpeg"
+              alt="World Natural Trade"
+            />
           </Link>
 
           <button

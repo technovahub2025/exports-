@@ -1,26 +1,40 @@
-﻿import './Gallery.css';
+import './Gallery.css';
 
 const galleryImages = [
-  { src: '/assets/images/galleryImg1.png', alt: 'World Natural Trade gallery image 1' },
-  { src: '/assets/images/galleryImg2.png', alt: 'World Natural Trade gallery image 2' },
-  { src: '/assets/images/galleryImg3.png', alt: 'World Natural Trade gallery image 3' },
-  { src: '/assets/images/galleryImg4.png', alt: 'World Natural Trade gallery image 4' },
-  { src: '/assets/images/galleryImg5.png', alt: 'World Natural Trade gallery image 5' },
-  { src: '/assets/images/galleryImg6.png', alt: 'World Natural Trade gallery image 6' },
+  { src: 'chilli.png', alt: 'Dried red chillies in a bowl' },
+  { src: 'Garlic-2.jpg', alt: 'Garlic bulbs and cloves' },
+  { src: 'Hydrated-Garlic-Flakes.jpg', alt: 'Garlic flakes' },
+  { src: 'coconut.png', alt: 'Workers gathering coconuts in a palm grove' },
+  { src: 'galleryImg5.png', alt: 'Coconuts piled inside a warehouse' },
+  { src: 'galleryImg2.png', alt: 'Workers sorting and bagging coconuts inside a warehouse' },
+  { src: 'galleryImg1.png', alt: 'Rows of yellow sacks outside a packing shed' },
+  { src: 'coco-coir.png', alt: 'Loose coconut coir fibers' },
+  { src: 'TurmericFinger.png', alt: 'Dried turmeric fingers in a bowl' },
+  { src: 'Dehydrated-Minced-Onion.png', alt: 'Dehydrated minced onion' },
+  { src: 'red-chilli-powder.png', alt: 'Ground red chilli powder' },
+  { src: 'Dehydrated-Onion-Powder.png', alt: 'Dehydrated onion powder' },
+  { src: 'turmericPowder.png', alt: 'Ground turmeric powder' },
+  { src: 'galleryImg4.png', alt: 'Green sacks stacked outside a warehouse' },
+  { src: 'galleryImg3.png', alt: 'Rows of pink sacks inside a packing shed' },
+  { src: 'galleryImg6.png', alt: 'Shipping container beside rows of packed green sacks' },
+  { src: 'turmeric.png', alt: 'Fresh turmeric roots and slices' },
+  { src: 'Onion.png', alt: 'Fresh red onions' },
+  { src: 'coco-peat-blocks.png', alt: 'Compressed coco peat blocks' },
 ];
 
-function GalleryColumn({ images, reverse = false }) {
-  const repeatedImages = [...images, ...images];
+const uniqueImages = [...new Map(galleryImages.map((image) => [image.src, image])).values()];
+const columnCount = 3;
+const galleryColumns = Array.from({ length: columnCount }, (_, columnIndex) =>
+  uniqueImages.filter((_, imageIndex) => imageIndex % columnCount === columnIndex)
+);
 
+function GalleryColumn({ images, reverse = false }) {
   return (
     <div className={`gallery-section__column ${reverse ? 'gallery-section__column--reverse' : ''}`}>
       <div className="gallery-section__track">
-        {repeatedImages.map((image, index) => (
-          <div
-            className="gallery-section__item"
-            key={`${image.src}-${index}`}
-          >
-            <img src={image.src} alt={image.alt} />
+        {images.map(({ src, alt }) => (
+          <div className="gallery-section__item" key={src}>
+            <img src={`/assets/images/${src}`} alt={alt} loading="lazy" decoding="async" />
           </div>
         ))}
       </div>
@@ -47,9 +61,11 @@ function Gallery() {
         </div>
 
         <div className="gallery-section__marquee">
-          <GalleryColumn images={galleryImages.slice(0, 3)} />
-          <GalleryColumn images={galleryImages.slice(3, 6)} reverse />
-          <GalleryColumn images={galleryImages.slice(0, 3)} />
+          <div className="gallery-section__layout">
+            {galleryColumns.map((images, columnIndex) => (
+              <GalleryColumn key={columnIndex} images={images} reverse={columnIndex === 1} />
+            ))}
+          </div>
         </div>
 
       </div>

@@ -1,6 +1,7 @@
 ﻿import { useEffect, useState } from 'react';
 import './Hero.css';
 import { FaWhatsapp } from 'react-icons/fa';
+import { Link } from 'react-router-dom';
 import { withBasePath } from '../../utils/basePath.js';
 
 const slides = [
@@ -14,11 +15,10 @@ const slides = [
   },
 ];
 
-const products = [
-  'Onion',
-  'Onion Powder',
-  'Red Chilli',
-  'Red Chilli Powder',
+const featuredProducts = [
+  { name: 'Red Chilli', image: 'red-chilli.jpg' },
+  { name: 'Turmeric', image: 'turmeric.jpg' },
+  { name: 'Coconut', image: 'coconut.jpg' },
 ];
 
 function Hero() {
@@ -93,72 +93,32 @@ function Hero() {
           </div>
         </div>
 
-        <div className="hero__right">
+        <section className="hero__showcase" aria-labelledby="hero-showcase-title">
+          <p className="hero__showcase-eyebrow">World Natural Trade</p>
+          <h2 id="hero-showcase-title">
+            Our Products, <span>Across the World.</span>
+          </h2>
+          <p className="hero__showcase-description">
+            Quality products. Reliable trade. Global opportunities.
+          </p>
 
-          <div className="hero__form-heading">
-            <h2>Request Estimate</h2>
+          <div className="hero__showcase-products">
+            {featuredProducts.map(({ name, image }) => (
+              <figure className="hero__product" key={name}>
+                <img
+                  src={withBasePath(`/assets/images/hero-products/${image}`)}
+                  alt=""
+                  decoding="async"
+                />
+                <figcaption>{name}</figcaption>
+              </figure>
+            ))}
           </div>
 
-          <div className="hero__form-body">
-            <form
-              className="hero__form"
-              onSubmit={(event) => event.preventDefault()}
-            >
-
-              <input
-                type="text"
-                placeholder="Name"
-              />
-
-              <div className="hero__form-row">
-                <input
-                  type="email"
-                  placeholder="Email"
-                  required
-                />
-
-                <input
-                  type="tel"
-                  placeholder="Mobile"
-                  required
-                />
-              </div>
-
-              <div className="hero__form-row">
-                <input
-                  type="text"
-                  placeholder="Country"
-                  required
-                />
-
-                <input
-                  type="text"
-                  placeholder="City"
-                  required
-                />
-              </div>
-
-              <select defaultValue="Onion" required>
-                {products.map((product) => (
-                  <option key={product} value={product}>
-                    {product}
-                  </option>
-                ))}
-              </select>
-
-              <textarea
-                rows="4"
-                placeholder="Message"
-              />
-
-              <button type="submit">
-                Submit
-              </button>
-
-            </form>
-          </div>
-
-        </div>
+          <Link to="/our-products/" className="hero__showcase-link">
+            Explore Products <span aria-hidden="true">↗</span>
+          </Link>
+        </section>
       </div>
 
       <a

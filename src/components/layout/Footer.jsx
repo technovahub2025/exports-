@@ -55,7 +55,11 @@ function Footer() {
             className="zaza-footer__company"
             style={{ '--footer-delay': '0s' }}
           >
-            <div className="zaza-footer__brand">World Natural Trade</div>
+            <img
+              src="/assets/images/world-natural-trade-logo.jpeg"
+              alt="World Natural Trade"
+              className="zaza-footer__logo"
+            />
 
             <p>
               Explore the products on this website and contact us for product
@@ -135,7 +139,7 @@ function Footer() {
             <h3>Contact Us</h3>
 
             <p>
-              No: 2, 1st Cross, Sarath Nagar, Pondicherry, India.
+              No. 26, Mariyamman Kovil Street, Moorthikuppam, Pondicherry – 607402, India
             </p>
 
             <a href="tel:+918268629162">
@@ -163,9 +167,9 @@ function Footer() {
           </p>
 
           <p>
-  Designed by{" "}
+  Powered by{" "}
   <a
-    href="https://technovahub.in/"
+    href="http://technovahub.in/"
     target="_blank"
     rel="noopener noreferrer"
   >

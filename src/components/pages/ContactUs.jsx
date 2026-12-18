@@ -15,7 +15,7 @@ const contactInfo = [
   {
     icon: FaLocationDot,
     title: 'Our Address',
-    content: 'No: 2, 1st Cross, Sarath Nagar, Pondicherry, India.'
+    content: 'No. 26, Mariyamman Kovil Street, Moorthikuppam, Pondicherry – 607402, India'
   },
   {
     icon: FaPhone,

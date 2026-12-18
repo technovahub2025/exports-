@@ -42,11 +42,16 @@
 }
 
 .gallery-section__marquee {
-  height: 650px;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  --gallery-height: 650px;
+  height: var(--gallery-height);
   overflow: hidden;
+}
+
+.gallery-section__layout {
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
 }
 
 .gallery-section__column {
@@ -59,12 +64,12 @@
   display: flex;
   flex-direction: column;
   gap: 20px;
-  animation: galleryScrollUp 18s linear infinite;
+  animation: galleryScroll 18s linear infinite alternate;
   will-change: transform;
 }
 
 .gallery-section__column--reverse .gallery-section__track {
-  animation-name: galleryScrollDown;
+  animation-direction: alternate-reverse;
   animation-duration: 21s;
 }
 
@@ -91,23 +96,13 @@
   animation-play-state: paused;
 }
 
-@keyframes galleryScrollUp {
+@keyframes galleryScroll {
   from {
     transform: translateY(0);
   }
 
   to {
-    transform: translateY(calc(-50% - 10px));
-  }
-}
-
-@keyframes galleryScrollDown {
-  from {
-    transform: translateY(calc(-50% - 10px));
-  }
-
-  to {
-    transform: translateY(0);
+    transform: translateY(min(0px, calc(var(--gallery-height) - 100%)));
   }
 }
 
@@ -117,7 +112,7 @@
   }
 
   .gallery-section__marquee {
-    height: 600px;
+    --gallery-height: 600px;
   }
 
   .gallery-section__item {
@@ -139,22 +134,44 @@
   }
 
   .gallery-section__marquee {
-    height: 500px;
-    grid-template-columns: 1fr;
-    gap: 16px;
+    --gallery-height: 500px;
   }
 
-  .gallery-section__column:nth-child(2),
-  .gallery-section__column:nth-child(3) {
-    display: none;
+  .gallery-section__layout {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    gap: 16px;
+    animation: galleryScroll 72s linear infinite alternate;
+  }
+
+  .gallery-section__column,
+  .gallery-section__track {
+    display: contents;
+  }
+
+  .gallery-section__track {
+    animation: none;
   }
 
   .gallery-section__item {
     flex-basis: 260px;
   }
+}
 
+@media (prefers-reduced-motion: reduce) {
+  .gallery-section__layout,
   .gallery-section__track {
-    gap: 16px;
-    animation-duration: 16s;
+    animation: none;
+  }
+
+  .gallery-section__column {
+    overflow-y: auto;
+  }
+}
+
+@media (max-width: 767px) and (prefers-reduced-motion: reduce) {
+  .gallery-section__marquee {
+    overflow-y: auto;
   }
 }

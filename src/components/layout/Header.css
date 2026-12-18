@@ -966,3 +966,29 @@
     letter-spacing: 0.3em;
   }
 }
+
+/* Active World Natural Trade logo */
+.zaza-header__logo img {
+  display: block !important;
+  width: 165px !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: center;
+  transform: none !important;
+}
+
+.zaza-mobile-menu__header img {
+  display: block;
+  width: 125px;
+  height: auto;
+  max-width: calc(100vw - 90px);
+  object-fit: contain;
+}
+
+@media (max-width: 767px) {
+  .zaza-header__logo img {
+    width: 135px !important;
+  }
+}

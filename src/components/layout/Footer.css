@@ -31,8 +31,9 @@
 
 .zaza-footer__logo {
   display: block;
-  width: 190px;
-  max-height: 65px;
+  width: 210px;
+  height: auto;
+  max-height: none;
   object-fit: contain;
   object-position: left center;
   margin-bottom: 22px;
@@ -149,6 +150,17 @@
   font-family: 'Poppins', sans-serif;
   font-size: 13px;
   color: rgba(255, 255, 255, 0.75);
+}
+
+.zaza-footer__bottom a {
+  color: #FFCA2F;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.zaza-footer__bottom a:hover {
+  color: #FFFFFF;
+  text-decoration: underline;
 }
 
 @media (max-width: 1024px) {
