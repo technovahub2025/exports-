@@ -1016,3 +1016,20 @@
     right: 12px;
   }
 }
+
+/* Compact contrast panel for the transparent World Natural Trade logo */
+.zaza-header__logo a,
+.zaza-mobile-menu__header a {
+  box-sizing: border-box;
+  padding: 5px 7px;
+  border-radius: 5px;
+  background: #ffffff;
+}
+
+@media (max-width: 767px) {
+  .zaza-header__logo a,
+  .zaza-mobile-menu__header a {
+    padding: 4px 6px;
+    border-radius: 5px;
+  }
+}
