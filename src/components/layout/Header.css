@@ -970,13 +970,29 @@
 /* Active World Natural Trade logo */
 .zaza-header__logo img {
   display: block !important;
-  width: clamp(125px, 34vw, 165px) !important;
+  width: clamp(150px, 14vw, 180px) !important;
   height: auto !important;
   max-width: 100% !important;
   max-height: none !important;
   object-fit: contain !important;
   object-position: center;
   transform: none !important;
+}
+
+@media (max-width: 767px) {
+  .zaza-header__logo img {
+    width: clamp(130px, 40vw, 150px) !important;
+  }
+
+  .zaza-mobile-menu__header img {
+    width: clamp(122px, 38vw, 145px) !important;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .zaza-header__logo img {
+    width: 165px !important;
+  }
 }
 
 .zaza-mobile-menu__header img {
@@ -1035,8 +1051,9 @@
 .zaza-header .world-natural-trade-logo-wrap > img,
 .zaza-footer .world-natural-trade-logo-wrap > img {
   filter:
-    drop-shadow(0 0 5px rgba(255, 255, 255, 0.76))
-    drop-shadow(0 0 14px rgba(255, 255, 255, 0.44));
+    drop-shadow(0 0 5px rgba(255, 255, 255, 0.72))
+    drop-shadow(0 0 13px rgba(255, 255, 255, 0.4))
+    drop-shadow(0 0 22px rgba(255, 255, 255, 0.16));
 }
 
 .zaza-footer__logo-wrap {
