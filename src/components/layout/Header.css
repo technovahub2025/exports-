@@ -1032,22 +1032,9 @@
   z-index: 1;
 }
 
-.zaza-header .world-natural-trade-logo-wrap::before,
-.zaza-footer .world-natural-trade-logo-wrap::before {
-  content: '';
-  position: absolute;
-  z-index: 0;
-  inset: -20% -12%;
-  border-radius: 50%;
-  background: radial-gradient(
-    ellipse at center,
-    rgba(255, 255, 255, 0.78) 0%,
-    rgba(255, 255, 255, 0.42) 34%,
-    rgba(255, 255, 255, 0.14) 58%,
-    rgba(255, 255, 255, 0) 80%
-  );
-  filter: blur(11px);
-  pointer-events: none;
+.zaza-header .world-natural-trade-logo-wrap > img,
+.zaza-footer .world-natural-trade-logo-wrap > img {
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.46));
 }
 
 .zaza-footer__logo-wrap {
